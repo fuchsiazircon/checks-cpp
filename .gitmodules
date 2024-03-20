@@ -1,0 +1,3 @@
+[submodule "third_party/shac/checks-starlark"]
+  path = third_party/shac/checks-starlark
+  url = https://fuchsia.googlesource.com/shac-project/checks-starlark
