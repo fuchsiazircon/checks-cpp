@@ -19,4 +19,4 @@ def register_clang_format(**kwargs):
     #   emit_message: Message to print in case of a found issue.
     #     String. E.g. "Please run <> to format your code."
 
-    shac.register_check(clang_format.with_args(**kwargs), formatter = True)
+    shac.register_check(clang_format.with_args(**kwargs))
