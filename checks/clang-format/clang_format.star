@@ -4,7 +4,7 @@
 
 def _clang_format(
         ctx,
-        tool = "clang-format",
+        tool_ctx = lambda ctx: "clang-format",
         extra_args = [],
         emit_level = "error",
         emit_message = "File is not formatted.",
@@ -12,6 +12,7 @@ def _clang_format(
         # For testing
         file_filter = lambda x: True):
     """Formats C/C++ files using clang-format."""
+    tool = tool_ctx(ctx)
 
     base_cmd = [tool]
 
